@@ -1,0 +1,5 @@
+run,concurrency,requests,failures,elapsed_seconds
+A,1,5,0,25.043
+B,5,20,0,25.169
+C,10,20,19,5.284
+D,10,20,0,25.553
